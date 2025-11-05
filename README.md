@@ -1,29 +1,74 @@
-# Stock Market Prediction
+# 📈 Stock Market Data Analysis
+
+This project explores stock market data using Python to uncover trends, volatility, and trading insights.  
+It demonstrates skills in **time series analysis, visualization, and financial storytelling**.
+
+---
+
+## 📌 Project Overview
+
+The analysis focuses on:
+- 📊 Understanding stock price movements over time  
+- 📉 Identifying volatility and moving averages  
+- 🔎 Comparing different sectors and companies  
+- 💡 Extracting insights useful for investors and analysts  
+
+---
+
+## 🧰 Tools & Libraries
+
+- **Python** (Jupyter Notebook)  
+- **Pandas & NumPy** → data cleaning and manipulation  
+- **Matplotlib & Seaborn** → visualization  
+- **yfinance API** → fetching stock data  
+
+---
+
+## 📊 Key Insights
+
+- Tech stocks show **higher volatility** compared to traditional sectors  
+- **Moving averages (50‑day vs 200‑day)** help identify long‑term vs short‑term trends  
+- **Trading volume spikes** often precede major price swings  
+- Market downturns and recoveries can be visualized clearly with time series plots  
+
+---
+
+## 📂 File Structure
+
+├── StockAnalysis.ipynb # Main analysis notebook 
+├── data/ # Raw and cleaned stock data 
+├── plots/ # Saved visualizations 
+├── README.md # Project documentation
 
 
-# Coding Challenge - Due Date, Thursday Sept 14 12 PM PST
+---
 
-Train a machine learning model of your choice on a company stock's historical data as well as 3 other data points. They can be the sentiment from twitter, news headlines, google trends, etc. Be creative, good luck!
+## 📸 Sample Visualizations
 
-## Overview
+- Line chart of stock prices over time  
+- Moving average overlays (50‑day, 200‑day)  
+- Volume vs price scatter plots  
+- Sector‑wise performance comparison  
 
-This is the code for [this](https://youtu.be/JuLCL3wCEAk) video on Youtube by Siraj Raval. This takes the past 10 years of historical price data from the Dow Jones and the news headlines from New York times articles (sentiment analysis) to predict future prices. 
+---
 
-## Dependencies
+## 👨‍💻 About Me
 
-* numpy
-* pandas
-* nltk
-* scikit-learn
+I'm **Jay Dukare**, a hands‑on electronics builder and data analytics enthusiast.  
+I specialize in turning raw datasets into meaningful insights and presenting them in a clear, recruiter‑friendly way.  
+My background in embedded systems and IoT also helps me simulate real‑world workflows for analytics integration.
 
-Install missing dependencies using [pip](https://pip.pypa.io/en/stable/)
+---
 
-## Usage
+## 🎯 Future Improvements
 
-Run the jupyter notebook by typing `jupyter notebook` in terminal
+- Add **ARIMA/LSTM forecasting** for stock price prediction  
+- Build an **interactive dashboard** using Streamlit or Power BI  
+- Expand analysis to include **portfolio optimization**  
+- Automate daily data updates with cloud pipelines  
 
-Install jupyter [here](http://jupyter.readthedocs.io/en/latest/install.html)
+---
 
-## Credits
+## 🔗 Live Repo
 
-Credits for this code go to [dineshdaultani](https://github.com/dineshdaultani). I've merely created a wrapper to get people started. 
+[Click here to view the project on GitHub](https://github.com/Jay5852/Financial-TimeSeries-Insights.git)
